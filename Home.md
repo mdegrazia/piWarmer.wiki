@@ -1,5 +1,5 @@
 # Overview
-
+***piWarmer is used at your own risk***
 This is a Python script that controls an AC/DC relay attached to a Raspberry Pi with a space heater plugged in. There is an Adafruit GSM Board that receives text messages using a Ting SIM card connected to the Raspberry Pi. When the Pi receives a text message it will turn the AC/DC relay on or off accordingly, thus powering the heater on or off. An optional MQ2 Gas Sensor can be attached. If the MQ2 Gas Sensor triggers, the heater will turn off. A configuration file controls how long the heater can run, phone numbers that are allowed to control the heater and specifies if the optional MQ2 Gas Sensor is connected.
 
 The following are a list of text messages that can be sent to the Pi that will control the heater (case insensitive):
